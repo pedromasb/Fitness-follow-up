@@ -1,4 +1,4 @@
-const CACHE = 'move-v4';
+const CACHE = 'move-v5';
 const ASSETS = [
   './',
   './index.html',
